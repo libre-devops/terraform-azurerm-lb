@@ -1,5 +1,12 @@
 # Azure Load Balancer Terraform Module
 
+> **SUPERSEDED**: this generic module is archived and will not receive a 4.x release. Use the
+> opinionated pair instead:
+> [terraform-azurerm-private-lb](https://github.com/libre-devops/terraform-azurerm-private-lb)
+> for internal load balancers and
+> [terraform-azurerm-public-lb](https://github.com/libre-devops/terraform-azurerm-public-lb)
+> for public ones.
+
 This Terraform module creates and manages Azure Load Balancers and their associated resources.
 
 ## Features
